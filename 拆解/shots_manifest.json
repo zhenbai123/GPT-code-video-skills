@@ -1,0 +1,560 @@
+{
+  "metadata": {
+    "file": "reference.mp4",
+    "filename": "miramusic-2133722520901882332.MP4",
+    "duration": 19.792,
+    "size_bytes": 15789234,
+    "bitrate_kbps": 6382.1,
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9 横屏",
+    "aspect_key": "landscape",
+    "fps": 24.0,
+    "total_frames_est": 475,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "has_audio": true,
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "encoder": "Lavc62.28.102 libx264",
+    "transcoded": false,
+    "transcoded_hints": [],
+    "aigc_hints": [],
+    "camera_hints": [],
+    "letterbox_ratio": 0.007,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavc62.28.102 libx264",
+      "language": "und",
+      "handler_name": "X-Qaptuur muxer"
+    }
+  },
+  "audio": {
+    "has_audio": true,
+    "mean_volume_db": -20.3,
+    "max_volume_db": -2.3,
+    "silences": [
+      {
+        "start": 5.93,
+        "end": 6.76,
+        "duration": 0.84
+      },
+      {
+        "start": 6.77,
+        "end": 7.26,
+        "duration": 0.49
+      },
+      {
+        "start": 12.24,
+        "end": 12.87,
+        "duration": 0.63
+      }
+    ],
+    "bpm_est": 162,
+    "bpm_candidates": [
+      81,
+      162
+    ],
+    "beat_sync_ratio": 0.9,
+    "audio_png": "audio.png",
+    "voice_activity_hint": "检测到 3 处明显静音/句间停顿（典型口播/旁白节奏）"
+  },
+  "rhythm": {
+    "cuts_count": 10,
+    "cuts_sec": [
+      3.708,
+      6.208,
+      8.708,
+      11.208,
+      13.167,
+      13.583,
+      14.0,
+      15.208,
+      16.875,
+      18.417
+    ],
+    "cuts_per_min": 30.3,
+    "avg_shot_sec": 1.8,
+    "min_shot_sec": 0.42,
+    "max_shot_sec": 3.71,
+    "motion_curve": "344444921229344399543600297959969994449"
+  },
+  "shots": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 3.708,
+      "duration": 3.708,
+      "start_frame": 0,
+      "end_frame": 89,
+      "files": {
+        "strip": "shots/shot_001.jpg",
+        "first": "shots/shot_001_first.jpg",
+        "last": "shots/shot_001_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 10.65,
+        "quantized_colors": 267,
+        "flat_block_ratio": 0.208,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.232,
+        "dominant_hex": [
+          "#ddeeee",
+          "#eeffff",
+          "#ddeeff",
+          "#eeeeee",
+          "#ccddee"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 2,
+      "start": 3.708,
+      "end": 6.208,
+      "duration": 2.5,
+      "start_frame": 89,
+      "end_frame": 149,
+      "files": {
+        "strip": "shots/shot_002.jpg",
+        "first": "shots/shot_002_first.jpg",
+        "last": "shots/shot_002_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.542,
+        "mean_frame_diff": 2.78,
+        "quantized_colors": 267,
+        "flat_block_ratio": 0.556,
+        "dark_ratio": 0.002,
+        "light_ui_ratio": 0.076,
+        "dominant_hex": [
+          "#113377",
+          "#113366",
+          "#224488",
+          "#112266",
+          "#88bbbb"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 3,
+      "start": 6.208,
+      "end": 8.708,
+      "duration": 2.5,
+      "start_frame": 149,
+      "end_frame": 209,
+      "files": {
+        "strip": "shots/shot_003.jpg",
+        "first": "shots/shot_003_first.jpg",
+        "last": "shots/shot_003_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 5.52,
+        "quantized_colors": 493,
+        "flat_block_ratio": 0.505,
+        "dark_ratio": 0.011,
+        "light_ui_ratio": 0.037,
+        "dominant_hex": [
+          "#224444",
+          "#223344",
+          "#113377",
+          "#112222",
+          "#663311"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 4,
+      "start": 8.708,
+      "end": 11.208,
+      "duration": 2.5,
+      "start_frame": 209,
+      "end_frame": 269,
+      "files": {
+        "strip": "shots/shot_004.jpg",
+        "first": "shots/shot_004_first.jpg",
+        "last": "shots/shot_004_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 13.81,
+        "quantized_colors": 270,
+        "flat_block_ratio": 0.549,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.002,
+        "dominant_hex": [
+          "#886644",
+          "#667744",
+          "#557755",
+          "#224488",
+          "#557766"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 5,
+      "start": 11.208,
+      "end": 13.167,
+      "duration": 1.959,
+      "start_frame": 269,
+      "end_frame": 316,
+      "files": {
+        "strip": "shots/shot_005.jpg",
+        "first": "shots/shot_005_first.jpg",
+        "last": "shots/shot_005_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 48,
+        "dup_frame_ratio": 0.723,
+        "mean_frame_diff": 3.43,
+        "quantized_colors": 96,
+        "flat_block_ratio": 0.924,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.0,
+        "dominant_hex": [
+          "#113377",
+          "#113366",
+          "#224488",
+          "#112266",
+          "#225599"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 6,
+      "start": 13.167,
+      "end": 13.583,
+      "duration": 0.416,
+      "start_frame": 316,
+      "end_frame": 326,
+      "files": {
+        "strip": "shots/shot_006.jpg",
+        "first": "shots/shot_006_first.jpg",
+        "last": "shots/shot_006_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 11,
+        "dup_frame_ratio": 0.1,
+        "mean_frame_diff": 15.74,
+        "quantized_colors": 370,
+        "flat_block_ratio": 0.298,
+        "dark_ratio": 0.079,
+        "light_ui_ratio": 0.022,
+        "dominant_hex": [
+          "#bbddaa",
+          "#bb4422",
+          "#000000",
+          "#eeddbb",
+          "#bb4433"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 7,
+      "start": 13.583,
+      "end": 14.0,
+      "duration": 0.417,
+      "start_frame": 326,
+      "end_frame": 336,
+      "files": {
+        "strip": "shots/shot_007.jpg",
+        "first": "shots/shot_007_first.jpg",
+        "last": "shots/shot_007_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 11,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 23.26,
+        "quantized_colors": 558,
+        "flat_block_ratio": 0.235,
+        "dark_ratio": 0.069,
+        "light_ui_ratio": 0.071,
+        "dominant_hex": [
+          "#ffddaa",
+          "#000000",
+          "#442211",
+          "#552211",
+          "#eeeedd"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 8,
+      "start": 14.0,
+      "end": 15.208,
+      "duration": 1.208,
+      "start_frame": 336,
+      "end_frame": 365,
+      "files": {
+        "strip": "shots/shot_008.jpg",
+        "first": "shots/shot_008_first.jpg",
+        "last": "shots/shot_008_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 29,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 28.14,
+        "quantized_colors": 612,
+        "flat_block_ratio": 0.326,
+        "dark_ratio": 0.008,
+        "light_ui_ratio": 0.212,
+        "dominant_hex": [
+          "#ff8822",
+          "#eeffaa",
+          "#ff9922",
+          "#ffffdd",
+          "#ff7711"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 9,
+      "start": 15.208,
+      "end": 16.875,
+      "duration": 1.667,
+      "start_frame": 365,
+      "end_frame": 405,
+      "files": {
+        "strip": "shots/shot_009.jpg",
+        "first": "shots/shot_009_first.jpg",
+        "last": "shots/shot_009_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 41,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 28.23,
+        "quantized_colors": 268,
+        "flat_block_ratio": 0.608,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.059,
+        "dominant_hex": [
+          "#224488",
+          "#225599",
+          "#3366aa",
+          "#ff6622",
+          "#114488"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 10,
+      "start": 16.875,
+      "end": 18.417,
+      "duration": 1.542,
+      "start_frame": 405,
+      "end_frame": 442,
+      "files": {
+        "strip": "shots/shot_010.jpg",
+        "first": "shots/shot_010_first.jpg",
+        "last": "shots/shot_010_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 38,
+        "dup_frame_ratio": 0.054,
+        "mean_frame_diff": 24.5,
+        "quantized_colors": 198,
+        "flat_block_ratio": 0.467,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.446,
+        "dominant_hex": [
+          "#ddeeee",
+          "#eeeeee",
+          "#eeffff",
+          "#ccddee",
+          "#ffffff"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    },
+    {
+      "index": 11,
+      "start": 18.417,
+      "end": 19.792,
+      "duration": 1.375,
+      "start_frame": 442,
+      "end_frame": 475,
+      "files": {
+        "strip": "shots/shot_011.jpg",
+        "first": "shots/shot_011_first.jpg",
+        "last": "shots/shot_011_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 33,
+        "dup_frame_ratio": 0.25,
+        "mean_frame_diff": 27.27,
+        "quantized_colors": 178,
+        "flat_block_ratio": 0.292,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.322,
+        "dominant_hex": [
+          "#ddeeee",
+          "#ccdddd",
+          "#ffffff",
+          "#eeeeee",
+          "#eeffff"
+        ]
+      },
+      "inferred": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      },
+      "review": {}
+    }
+  ]
+}

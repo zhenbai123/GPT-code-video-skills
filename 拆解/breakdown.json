@@ -1,0 +1,1081 @@
+{
+  "schema_version": "2.1",
+  "lang": "zh-CN",
+  "generated_at": "2026-12-26T16:37:23",
+  "metadata": {
+    "file": "reference.mp4",
+    "filename": "miramusic-2133722520901882332.MP4",
+    "duration": 19.792,
+    "size_bytes": 15789234,
+    "bitrate_kbps": 6382.1,
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9 横屏",
+    "aspect_key": "landscape",
+    "fps": 24.0,
+    "total_frames_est": 475,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "has_audio": true,
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "encoder": "Lavc62.28.102 libx264",
+    "transcoded": false,
+    "transcoded_hints": [],
+    "aigc_hints": [],
+    "camera_hints": [],
+    "letterbox_ratio": 0.007,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavc62.28.102 libx264",
+      "language": "und",
+      "handler_name": "X-Qaptuur muxer"
+    }
+  },
+  "audio": {
+    "has_audio": true,
+    "mean_volume_db": -20.3,
+    "max_volume_db": -2.3,
+    "silences": [
+      {
+        "start": 5.93,
+        "end": 6.76,
+        "duration": 0.84
+      },
+      {
+        "start": 6.77,
+        "end": 7.26,
+        "duration": 0.49
+      },
+      {
+        "start": 12.24,
+        "end": 12.87,
+        "duration": 0.63
+      }
+    ],
+    "bpm_est": null,
+    "bpm_candidates": [],
+    "beat_sync_ratio": null,
+    "audio_png": "audio.png",
+    "voice_activity_hint": "风声与元素音效为主，三次重击在第 309、313、317 帧。随后可听到无词呐喊，无明显持续乐拍。低电平区段仍可听到环境声。"
+  },
+  "rhythm": {
+    "cuts_count": 10,
+    "cuts_sec": [
+      3.708,
+      6.208,
+      8.708,
+      11.208,
+      13.167,
+      13.583,
+      14.0,
+      15.208,
+      16.875,
+      18.417
+    ],
+    "cuts_per_min": 30.3,
+    "avg_shot_sec": 1.8,
+    "min_shot_sec": 0.42,
+    "max_shot_sec": 3.71,
+    "motion_curve": "344444921229344399543600297959969994449"
+  },
+  "made_mix": {
+    "anim_2d": 100.0
+  },
+  "readers": [
+    "deterministic_probe",
+    "agent"
+  ],
+  "story": {
+    "summary": "云海上，三人各自唤出水、火与风。三次重击切出三张脸，元素能量冲破画框，在云层中央撞出一个圆洞。全片 475 帧，以下按 11 个自动检测的段落整理，分屏与快切的具体动作落点见各段帧号。",
+    "hook": "开场从云隙看见田野，结尾三人击开云层，露出同一片地貌。",
+    "highlights": [
+      "@308、312、316 依次分屏",
+      "@365 墨线崩开",
+      "@442–445 四帧黑白冲击画",
+      "@449 云洞出现"
+    ],
+    "notRecovered": [
+      "原始分层与作画工程、制作工具、是否使用生成式处理及原声分轨均无法从成片确认。"
+    ]
+  },
+  "cast": {
+    "visual_style": "二维动画，人物以轮廓线和分块阴影塑形，云景柔和，高潮切换为粗墨排线。仅按可见画面分类，无法从成片确定制作工具或是否有 AI 参与。",
+    "characters": [
+      "蓝发、水色眼睛、白裙与青色水手领、贝壳状耳饰，对应水。",
+      "红发、金色眼睛、白色火纹短外套，对应火。",
+      "绿发、绿眼、浅色缠带与绿色飘带，对应风。"
+    ],
+    "settings": [
+      "云海上方，云隙下可见田野与河道。",
+      "深蓝天空和逆光云层，结尾回到俯瞰田野的视角。"
+    ],
+    "props_and_real_materials": [
+      "用户提供的 MP4 含完整合成画面与立体声混音。没有单独提供角色原画、透明特效层或工程文件。"
+    ]
+  },
+  "audio_review": {
+    "speech_kind": "fragments",
+    "voice_source": "@320–359 可听到无词呐喊，未听到可辨对白或旁白。混音无法确认录音方式。",
+    "bgm_source": "未听到持续且清晰的音乐脉冲。动作音效与画面逐帧对位，全局 BPM 不用于剪辑。",
+    "sfx_events": [
+      {
+        "frame": 0,
+        "event": "高空风声"
+      },
+      {
+        "frame": 122,
+        "event": "水泡初响"
+      },
+      {
+        "frame": 126,
+        "event": "水泡"
+      },
+      {
+        "frame": 132,
+        "event": "水泡"
+      },
+      {
+        "frame": 175,
+        "event": "点火"
+      },
+      {
+        "frame": 260,
+        "event": "风声上扬"
+      },
+      {
+        "frame": 293,
+        "event": "轻滴声"
+      },
+      {
+        "frame": 309,
+        "event": "第一记重击"
+      },
+      {
+        "frame": 313,
+        "event": "第二记重击"
+      },
+      {
+        "frame": 317,
+        "event": "第三记重击"
+      },
+      {
+        "frame": 320,
+        "event": "呐喊升高"
+      },
+      {
+        "frame": 381,
+        "event": "火流破空"
+      },
+      {
+        "frame": 401,
+        "event": "水流掠过"
+      },
+      {
+        "frame": 415,
+        "event": "风旋掠过"
+      },
+      {
+        "frame": 450,
+        "event": "云洞爆响"
+      }
+    ],
+    "notRecovered": [
+      "独立风声、能量音效与人声分轨。"
+    ]
+  },
+  "shots": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 3.708,
+      "duration": 3.708,
+      "start_frame": 0,
+      "end_frame": 89,
+      "files": {
+        "strip": "shots/shot_001.jpg",
+        "first": "shots/shot_001_first.jpg",
+        "last": "shots/shot_001_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 10.65,
+        "quantized_colors": 267,
+        "flat_block_ratio": 0.208,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.232,
+        "dominant_hex": [
+          "#ddeeee",
+          "#eeffff",
+          "#ddeeff",
+          "#eeeeee",
+          "#ccddee"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 线描人物与柔边云团质感分明，发梢逐束变形，投影是成块明暗。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "线描人物与柔边云团质感分明，发梢逐束变形，投影是成块明暗。",
+        "description": "前景两人背对镜头，云隙下有河道和格状田野，第三人悬在远处。",
+        "camera": "倾斜俯视远景，缓推并侧倾",
+        "narrative": {
+          "role": "建立空间",
+          "point": "高空三角站位"
+        },
+        "performance": {
+          "emotion": "蓄势",
+          "action": "发梢和裙摆随风，三人距离拉开",
+          "tone": "风声、轻微衣料响"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。白云映着浅蓝天空，红发在左下，蓝发在右下，绿发在远处上方。",
+        "video_prompt": "保留参考片角色、线条与配色。镜头掠过云海向前缓推，地平线逐渐倾斜。保持三角站位，近处两人的发丝和衣摆持续起伏，远处田野移动更慢。音效取自原片，风声、轻微衣料响。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Drift forward and bank above cloud gaps and fields. Hold the triangle with red near left, blue near right and green far ahead. Let hair and hems ripple while the distant land moves more slowly. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@0–88（含首尾）。@0–88 分开远地、近云、三人，按景深差速平移并旋转。保留发丝变形，@89 硬切。 主色参考 #ddeeee、#eeffff、#ddeeff。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "start": 3.708,
+      "end": 6.208,
+      "duration": 2.5,
+      "start_frame": 89,
+      "end_frame": 149,
+      "files": {
+        "strip": "shots/shot_002.jpg",
+        "first": "shots/shot_002_first.jpg",
+        "last": "shots/shot_002_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.542,
+        "mean_frame_diff": 2.78,
+        "quantized_colors": 267,
+        "flat_block_ratio": 0.556,
+        "dark_ratio": 0.002,
+        "light_ui_ratio": 0.076,
+        "dominant_hex": [
+          "#113377",
+          "#113366",
+          "#224488",
+          "#112266",
+          "#88bbbb"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 发卷、海军领和耳饰有明确轮廓，水珠亮边和透明内色层次独立。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "发卷、海军领和耳饰有明确轮廓，水珠亮边和透明内色层次独立。",
+        "description": "蓝发角色抬手到胸前，透明水珠依次掠过脸侧和额头。",
+        "camera": "平视中近景，略带仰角",
+        "narrative": {
+          "role": "水",
+          "point": "由手到额的视线引导"
+        },
+        "performance": {
+          "emotion": "专注",
+          "action": "抬臂、仰头，水珠上浮",
+          "tone": "水泡轻响"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。蓝发、贝壳状耳饰、青色水手领，后方蓝天与云带，右侧有虚焦发丝。",
+        "video_prompt": "保留参考片角色、线条与配色。从手臂垂下开始，抬手至胸前并仰头。让几颗高光清晰的水珠从手边错时上浮，经面颊到额前，保留眼神。音效取自原片，水泡轻响。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Raise one hand to the chest and look up. Float translucent beads with crisp highlights past the cheek toward the forehead in staggered arcs, keeping the eyes readable. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@89–148（含首尾）。@98 抬臂，@110 手到胸前，@121 指旁发光，@126 颊侧成珠，@131 升至额前，@134 再亮。水泡音落在 @122、126、132。 主色参考 #113377、#113366、#224488。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "start": 6.208,
+      "end": 8.708,
+      "duration": 2.5,
+      "start_frame": 149,
+      "end_frame": 209,
+      "files": {
+        "strip": "shots/shot_003.jpg",
+        "first": "shots/shot_003_first.jpg",
+        "last": "shots/shot_003_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 5.52,
+        "quantized_colors": 493,
+        "flat_block_ratio": 0.505,
+        "dark_ratio": 0.011,
+        "light_ui_ratio": 0.037,
+        "dominant_hex": [
+          "#224444",
+          "#223344",
+          "#113377",
+          "#112222",
+          "#663311"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 发束以大片红褐阴影分层，火苗为黄芯橘边的逐帧变形色块。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "发束以大片红褐阴影分层，火苗为黄芯橘边的逐帧变形色块。",
+        "description": "越过青色发梢看向红发角色。她翻掌，一团火从指间冒出，缩成竖焰。",
+        "camera": "越肩中景，前景虚焦",
+        "narrative": {
+          "role": "火",
+          "point": "翻掌点燃"
+        },
+        "performance": {
+          "emotion": "从容",
+          "action": "抬手翻掌，火星散开",
+          "tone": "扑响、细碎燃烧声"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。红发侧影与白色火纹外套置左，右侧遮入虚焦青发和耳饰。",
+        "video_prompt": "保留参考片角色、线条与配色。保持越肩视角和右前景遮挡，红发角色抬手翻掌。指间火星瞬间膨胀，收束为掌上短焰，余烬向上散。音效取自原片，扑响、细碎燃烧声。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Hold an over-the-shoulder view past soft teal hair. The red-haired figure turns her palm up. A spark flares, settles into an upright flame and sheds small embers. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@149–208（含首尾）。@155 抬手，@170 翻掌，@173 火星、@174 起焰、@176 放大、@182 收束。火焰根部跟掌心，右前景置顶。 主色参考 #224444、#223344、#113377。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "start": 8.708,
+      "end": 11.208,
+      "duration": 2.5,
+      "start_frame": 209,
+      "end_frame": 269,
+      "files": {
+        "strip": "shots/shot_004.jpg",
+        "first": "shots/shot_004_first.jpg",
+        "last": "shots/shot_004_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 60,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 13.81,
+        "quantized_colors": 270,
+        "flat_block_ratio": 0.549,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.002,
+        "dominant_hex": [
+          "#886644",
+          "#667744",
+          "#557755",
+          "#224488",
+          "#557766"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 足踝缠带的明暗边界、发束外轮廓和风纹均为绘制线条与色面。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "足踝缠带的明暗边界、发束外轮廓和风纹均为绘制线条与色面。",
+        "description": "镜头从缠带的足踝向上摇，绿色旋带从手边绕过身体，逆光照亮发缘。",
+        "camera": "低机位仰拍，沿身体上摇",
+        "narrative": {
+          "role": "风",
+          "point": "逆光中显露第三人"
+        },
+        "performance": {
+          "emotion": "沉静",
+          "action": "旋带绕手，闭眼再睁眼",
+          "tone": "旋风逐渐抬高"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。仰拍凌空双足与浅色缠带，一束长绿发掠过蓝天。",
+        "video_prompt": "保留参考片角色、线条与配色。镜头向上摇，绿色风带从手边绕出并在身体前后交错。逆光勾亮发缘，角色短暂闭眼再睁开，细带甩向右方。音效取自原片，旋风逐渐抬高。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Tilt up from the wrapped ankles. Green ribbons curl around the hand and cross in front of and behind the body. Rim-light the hair, blink once and send a strand off to the right. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@209–268（含首尾）。@209 起摇，@227 手与旋带入画，@242 风纹渐亮，@255 闭眼，@257 睁眼，@262 绿带飞向画右。旋带按遮挡关系分前后层。 主色参考 #886644、#667744、#557755。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "start": 11.208,
+      "end": 13.167,
+      "duration": 1.959,
+      "start_frame": 269,
+      "end_frame": 316,
+      "files": {
+        "strip": "shots/shot_005.jpg",
+        "first": "shots/shot_005_first.jpg",
+        "last": "shots/shot_005_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 48,
+        "dup_frame_ratio": 0.723,
+        "mean_frame_diff": 3.43,
+        "quantized_colors": 96,
+        "flat_block_ratio": 0.924,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.0,
+        "dominant_hex": [
+          "#113377",
+          "#113366",
+          "#224488",
+          "#112266",
+          "#225599"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 光点有绘制亮边，转场后的脸部出现浓黑排线和不规则墨边。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "光点有绘制亮边，转场后的脸部出现浓黑排线和不规则墨边。",
+        "description": "水珠、火苗和绿色细带掠入蓝天，短暂清空后蓝、红两格依次入画。",
+        "camera": "固定天空转斜边特写",
+        "narrative": {
+          "role": "停顿",
+          "point": "留白转入分屏"
+        },
+        "performance": {
+          "emotion": "收紧",
+          "action": "元素趋近，前两人低头咬牙",
+          "tone": "单滴水声、两记重击"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。深蓝渐变天空，低处薄云，大面积留白。",
+        "video_prompt": "保留参考片角色、线条与配色。一颗水珠从左上、一簇火从右上驶来，绿色细线随后从左飞入。减速、清空三帧，再用两道斜切墨框依次亮出蓝发与红发面孔。音效取自原片，单滴水声、两记重击。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Bring a water bead from the upper left, a flame from the upper right and a green strand from the left. Decelerate, clear the sky for three frames, then reveal blue and red faces in successive angled ink panels. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@269–315（含首尾）。@271 水珠，@273 火苗，@282 绿带，@305–307 空天，@308 左蓝、@312 中红硬入。音效重击 @309、313。 主色参考 #113377、#113366、#224488。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "start": 13.167,
+      "end": 13.583,
+      "duration": 0.416,
+      "start_frame": 316,
+      "end_frame": 326,
+      "files": {
+        "strip": "shots/shot_006.jpg",
+        "first": "shots/shot_006_first.jpg",
+        "last": "shots/shot_006_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 11,
+        "dup_frame_ratio": 0.1,
+        "mean_frame_diff": 15.74,
+        "quantized_colors": 370,
+        "flat_block_ratio": 0.298,
+        "dark_ratio": 0.079,
+        "light_ui_ratio": 0.022,
+        "dominant_hex": [
+          "#bbddaa",
+          "#bb4422",
+          "#000000",
+          "#eeddbb",
+          "#bb4433"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 三格脸部的发线和阴影排线随动作更换，斜黑界线保持分隔。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "三格脸部的发线和阴影排线随动作更换，斜黑界线保持分隔。",
+        "description": "绿发角色填满右侧空位，三人抬头张口，眉眼逐渐收紧。",
+        "camera": "三联斜切特写",
+        "narrative": {
+          "role": "三分屏",
+          "point": "右侧补齐"
+        },
+        "performance": {
+          "emotion": "爆发前蓄力",
+          "action": "从咬牙转为喊叫",
+          "tone": "第三次重击接无词喊声"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。左蓝中红右绿，三张近脸由两条不规则黑墨斜线分割。",
+        "video_prompt": "保留参考片角色、线条与配色。绿发面孔补入右格。三人在各自格内抬头，瞪眼并张口呐喊。保留粗黑排线和错开的肩颈动作。音效取自原片，第三次重击接无词喊声。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Complete the right panel with green. All three lift their heads, widen their eyes and start shouting inside the ink borders. Offset shoulder motion slightly between panels. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@316–325（含首尾）。@316 右绿入画，@317 重击，@320 呐喊。保持左右斜遮罩和中央梯形，约两帧一姿势，@325 仍有明确面部线条。 主色参考 #bbddaa、#bb4422、#000000。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "start": 13.583,
+      "end": 14.0,
+      "duration": 0.417,
+      "start_frame": 326,
+      "end_frame": 336,
+      "files": {
+        "strip": "shots/shot_007.jpg",
+        "first": "shots/shot_007_first.jpg",
+        "last": "shots/shot_007_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 11,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 23.26,
+        "quantized_colors": 558,
+        "flat_block_ratio": 0.235,
+        "dark_ratio": 0.069,
+        "light_ui_ratio": 0.071,
+        "dominant_hex": [
+          "#ffddaa",
+          "#000000",
+          "#442211",
+          "#552211",
+          "#eeeedd"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 同一分格下，口腔、瞳孔和发线成组换形，面部可见粗细不一的笔触。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "同一分格下，口腔、瞳孔和发线成组换形，面部可见粗细不一的笔触。",
+        "description": "三人嘴形继续张大，水蓝、橙红与嫩绿逐渐照亮下颌。",
+        "camera": "三联大特写",
+        "narrative": {
+          "role": "呐喊",
+          "point": "光从下方逼近"
+        },
+        "performance": {
+          "emotion": "高声呐喊",
+          "action": "下颌打开，视线向前",
+          "tone": "无词喊声升高"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。延续蓝红绿三格，三人目光朝前，口部张开，暗部可见短排线。",
+        "video_prompt": "保留参考片角色、线条与配色。保持斜框和三人视线方向。嘴形张到最大，短排线跟随面颊变形，画面底部开始透出各自的元素光。音效取自原片，无词喊声升高。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Hold the angled borders and eye lines. Open the mouths wider, let the hatching follow the cheeks, then spill blue, orange and green light up from the lower edge. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@326–335（含首尾）。@326–333 推高张口幅度，@334–335 各格从下方提亮。色光限于本格，保留瞳孔和墨线。 主色参考 #ffddaa、#000000、#442211。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "start": 14.0,
+      "end": 15.208,
+      "duration": 1.208,
+      "start_frame": 336,
+      "end_frame": 365,
+      "files": {
+        "strip": "shots/shot_008.jpg",
+        "first": "shots/shot_008_first.jpg",
+        "last": "shots/shot_008_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 29,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 28.14,
+        "quantized_colors": 612,
+        "flat_block_ratio": 0.326,
+        "dark_ratio": 0.008,
+        "light_ui_ratio": 0.212,
+        "dominant_hex": [
+          "#ff8822",
+          "#eeffaa",
+          "#ff9922",
+          "#ffffdd",
+          "#ff7711"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 三种能量由形态不同的手绘边缘、色芯和亮斑组成，墨框逐步断裂。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "三种能量由形态不同的手绘边缘、色芯和亮斑组成，墨框逐步断裂。",
+        "description": "水浪、烈焰与旋风覆盖三张脸，人物在各自色流里缩小，斜边逐渐崩解。",
+        "camera": "分格内快速拉远",
+        "narrative": {
+          "role": "变身",
+          "point": "颜色吞没轮廓"
+        },
+        "performance": {
+          "emotion": "释放",
+          "action": "人物退入元素流，边框碎裂",
+          "tone": "呐喊转轰鸣"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。由蓝红绿三色下照光托起的极近面部，黑色斜边仍完整。",
+        "video_prompt": "保留参考片角色、线条与配色。水浪、火舌与风旋各自从下方涌起，覆盖人物。把三人迅速拉远，保留三种流体的差异，最后让墨框被亮色侵蚀。音效取自原片，呐喊转轰鸣。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Drive water, flames and a green vortex upward within separate panels. Pull rapidly away from the figures, preserving each current’s distinct silhouette. Let the bright edges eat into the ink dividers. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@336–364（含首尾）。@336–337 保留脸部，@338 起向上覆盖，@345 人影已缩入色流，@361 侵蚀边线，@363 扭曲，至 @364 保留少量墨块。 主色参考 #ff8822、#eeffaa、#ff9922。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "start": 15.208,
+      "end": 16.875,
+      "duration": 1.667,
+      "start_frame": 365,
+      "end_frame": 405,
+      "files": {
+        "strip": "shots/shot_009.jpg",
+        "first": "shots/shot_009_first.jpg",
+        "last": "shots/shot_009_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 41,
+        "dup_frame_ratio": 0.0,
+        "mean_frame_diff": 28.23,
+        "quantized_colors": 268,
+        "flat_block_ratio": 0.608,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.059,
+        "dominant_hex": [
+          "#224488",
+          "#225599",
+          "#3366aa",
+          "#ff6622",
+          "#114488"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 火焰拖尾与飞溅水滴以不同方向的亮色笔触替换，人物轮廓随冲刺拉长。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "火焰拖尾与飞溅水滴以不同方向的亮色笔触替换，人物轮廓随冲刺拉长。",
+        "description": "墨块散开，火流斜冲镜头，蓝色水带从下方接入，绕人物旋成双股。",
+        "camera": "先斜向跟拍，后快速推进",
+        "narrative": {
+          "role": "破框",
+          "point": "火流交给水流"
+        },
+        "performance": {
+          "emotion": "突进",
+          "action": "红发掠过，蓝发从水旋中迎面冲来",
+          "tone": "连续破空声"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。黑墨碎屑和三色余光过渡到深蓝天空。",
+        "video_prompt": "保留参考片角色、线条与配色。斜框碎开，红发角色裹着火流从右上掠向左下。火尾退出，水带向上卷起双螺旋，蓝发角色迅速逼近，水花冲向镜头。音效取自原片，连续破空声。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Break the dividers into ink flecks. Send the red figure diagonally from upper right to lower left in fire. Let a water helix climb through the fading trail, rush toward blue and scatter spray at the lens. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@365–404（含首尾）。@365 破框，@367 露天，@380–381 火中面部，@383 火焰铺满。@384 水流接入，@388 双螺旋，@399–403 拉近，@404 碎成水花。 主色参考 #224488、#225599、#3366aa。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "start": 16.875,
+      "end": 18.417,
+      "duration": 1.542,
+      "start_frame": 405,
+      "end_frame": 442,
+      "files": {
+        "strip": "shots/shot_010.jpg",
+        "first": "shots/shot_010_first.jpg",
+        "last": "shots/shot_010_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 38,
+        "dup_frame_ratio": 0.054,
+        "mean_frame_diff": 24.5,
+        "quantized_colors": 198,
+        "flat_block_ratio": 0.467,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.446,
+        "dominant_hex": [
+          "#ddeeee",
+          "#eeeeee",
+          "#eeffff",
+          "#ccddee",
+          "#ffffff"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 绿光尖端的速度线、云面色层和三条不同笔触的拖尾构成方向关系。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "绿光尖端的速度线、云面色层和三条不同笔触的拖尾构成方向关系。",
+        "description": "水花后绿光俯冲，视野转向云面。火从右、水从左、风从上方汇向一点。",
+        "camera": "仰视远景转俯看云层",
+        "narrative": {
+          "role": "合流",
+          "point": "三路汇向云面"
+        },
+        "performance": {
+          "emotion": "加速",
+          "action": "绿光穿场，三人同时逼近落点",
+          "tone": "呼啸与冲击前的短促扫动"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。深蓝天空中残留水滴，画面上方一点绿光。",
+        "video_prompt": "保留参考片角色、线条与配色。散去近处水滴，让绿色尖光由远及近冲下，带出云面。火从右、水从左上、绿风从顶端同时压向云层同一点。音效取自原片，呼啸与冲击前的短促扫动。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Clear the spray as a green streak dives toward the camera and reveals the cloud deck. Converge fire from the right, water from upper left and wind from overhead at one point. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@405–441（含首尾）。@405–407 水花退去，@408 绿光可辨，@415–419 加速穿场，@420 云层入画，@424 火、@429 水入画，@441 三条路径逼近交点。 主色参考 #ddeeee、#eeeeee、#eeffff。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "start": 18.417,
+      "end": 19.792,
+      "duration": 1.375,
+      "start_frame": 442,
+      "end_frame": 475,
+      "files": {
+        "strip": "shots/shot_011.jpg",
+        "first": "shots/shot_011_first.jpg",
+        "last": "shots/shot_011_last.jpg"
+      },
+      "metrics": {
+        "frames_sampled": 33,
+        "dup_frame_ratio": 0.25,
+        "mean_frame_diff": 27.27,
+        "quantized_colors": 178,
+        "flat_block_ratio": 0.292,
+        "dark_ratio": 0.0,
+        "light_ui_ratio": 0.322,
+        "dominant_hex": [
+          "#ddeeee",
+          "#ccdddd",
+          "#ffffff",
+          "#eeeeee",
+          "#eeffff"
+        ]
+      },
+      "inferred": {
+        "label": "anim_2d",
+        "label_zh": "2D 动画",
+        "confidence": 0.98,
+        "runner_up": "code_render",
+        "runner_up_zh": "代码/模板渲染",
+        "decided_by": "fused(agent)",
+        "needs_visual_review": false,
+        "review_reason": "已查看故事板与三联画面。",
+        "evidence": [
+          "[agent] 连续四幅黑白笔触组成冲击瞬间，随后切回绘制云层和清晰的角色色块。"
+        ]
+      },
+      "review": {
+        "label_probs": {
+          "anim_2d": 0.98,
+          "code_render": 0.02
+        },
+        "ai_edits": [],
+        "evidence": "连续四幅黑白笔触组成冲击瞬间，随后切回绘制云层和清晰的角色色块。",
+        "description": "四帧黑白冲击图后，三人弹开。圆形云洞露出田野和河道，最后切黑。",
+        "camera": "俯视大全景，迅速拉开后减速",
+        "narrative": {
+          "role": "冲击与回望",
+          "point": "重见开头的田野"
+        },
+        "performance": {
+          "emotion": "余震",
+          "action": "冲击向外扩散，三人分立洞口",
+          "tone": "低频爆响后快速收声"
+        },
+        "overlay_text": "无字幕或常驻文字",
+        "embedded_assets": [],
+        "image_prompt": "沿用所给片段的二维动画画风与角色造型，16:9 横构图。黑底白色锐利斩线，三路交汇点为中心。",
+        "video_prompt": "保留参考片角色、线条与配色。用四张不同的黑白冲击图强调碰撞。切回高空俯视，三人向外弹开，云洞迅速扩张再缓下来，露出开场田野，最后两帧黑场。音效取自原片，低频爆响后快速收声。无字幕。",
+        "video_prompt_en": "Match the supplied 2D animation, character designs and palette. Flash four distinct black-and-white impact drawings. Cut overhead as the figures recoil. Open a circular gap in the clouds quickly, ease out over the fields from the opening, and end on two black frames. Keep the corresponding source sound and omit captions.",
+        "code_spec": "24 fps，@442–474（含首尾）。@442 黑底白斩，@443 白色放射，@444 白底黑墨，@445 黑底白环。@446 回俯视，@449–450 云洞急开，@454 见田野，@472 止，@473–474 全黑。 主色参考 #ddeeee、#ccdddd、#ffffff。"
+      },
+      "initial_probe": {
+        "label": "live_action",
+        "label_zh": "实拍",
+        "confidence": 0.42,
+        "runner_up": "ai_video",
+        "runner_up_zh": "AI 生成视频",
+        "decided_by": "deterministic_probe",
+        "needs_visual_review": true,
+        "review_reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认",
+        "evidence": [
+          "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+        ]
+      }
+    }
+  ],
+  "audio_probe_before_listening": {
+    "bpm_est": 162,
+    "bpm_candidates": [
+      81,
+      162
+    ],
+    "beat_sync_ratio": 0.9,
+    "voice_activity_hint": "检测到 3 处明显静音/句间停顿（典型口播/旁白节奏）"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "instructions": "请多模态 Agent 依次查看 storyboard.jpg 与每个镜头的 shots/shot_XXX.jpg，将真实视觉判断填入 review_answers.json，然后运行 `python3 scripts/reverse_video_probe.py apply-review <输出目录> --by agent` 融合写回报告。未看图的镜头请保持 label_probs 为空 {}。",
+  "storyboard": "storyboard.jpg",
+  "audio_png": "audio.png",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0:00.00–0:03.71",
+      "frames": "@0–@89",
+      "priority": "high",
+      "image": "shots/shot_001.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 2,
+      "time": "0:03.71–0:06.21",
+      "frames": "@89–@149",
+      "priority": "high",
+      "image": "shots/shot_002.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 3,
+      "time": "0:06.21–0:08.71",
+      "frames": "@149–@209",
+      "priority": "high",
+      "image": "shots/shot_003.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 4,
+      "time": "0:08.71–0:11.21",
+      "frames": "@209–@269",
+      "priority": "high",
+      "image": "shots/shot_004.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 5,
+      "time": "0:11.21–0:13.17",
+      "frames": "@269–@316",
+      "priority": "high",
+      "image": "shots/shot_005.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 6,
+      "time": "0:13.17–0:13.58",
+      "frames": "@316–@326",
+      "priority": "high",
+      "image": "shots/shot_006.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 7,
+      "time": "0:13.58–0:14.00",
+      "frames": "@326–@336",
+      "priority": "high",
+      "image": "shots/shot_007.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 8,
+      "time": "0:14.00–0:15.21",
+      "frames": "@336–@365",
+      "priority": "high",
+      "image": "shots/shot_008.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 9,
+      "time": "0:15.21–0:16.88",
+      "frames": "@365–@405",
+      "priority": "high",
+      "image": "shots/shot_009.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 10,
+      "time": "0:16.88–0:18.42",
+      "frames": "@405–@442",
+      "priority": "high",
+      "image": "shots/shot_010.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    },
+    {
+      "shot": 11,
+      "time": "0:18.42–0:19.79",
+      "frames": "@442–@475",
+      "priority": "high",
+      "image": "shots/shot_011.jpg",
+      "probe_guess": "live_action",
+      "probe_confidence": 0.42,
+      "probe_evidence": [
+        "像素统计不足以区分实拍与 AI 生成，已标记待看图确认"
+      ],
+      "reason": "实拍 / AI / 2D / 影视片段必须经多模态看图复核确认"
+    }
+  ]
+}

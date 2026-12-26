@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三相 · 逐帧对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101317;color:#f1f4f6;font:14px system-ui,sans-serif}main{max-width:min(1320px,calc((100vh - 215px)*16/9));margin:22px auto;padding:0 16px}
+header,footer,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{margin:0 0 14px}strong{font-size:22px;letter-spacing:.15em}a,small{font-size:13px;text-decoration:none;color:#a6b7c4}a{margin-left:auto}a:hover{color:white}
+section{position:relative;background:black;aspect-ratio:16/9;overflow:hidden;cursor:ew-resize;touch-action:none;--at:50%}
+video{position:absolute;inset:0;width:100%;height:100%}#left{clip-path:inset(0 calc(100% - var(--at)) 0 0)}i{position:absolute;left:var(--at);height:100%;border-left:1px solid white;box-shadow:0 0 6px #0007}
+i:after{content:'‹  ›';white-space:pre;position:absolute;top:50%;left:0;transform:translate(-50%,-50%);background:#15191fcc;border:1px solid #fffc;font:17px/32px system-ui;border-radius:50%;width:32px;text-align:center}
+label{position:absolute;top:13px;background:#0c1522ab;color:white;padding:5px 10px;border-radius:5px;font-size:12px;pointer-events:none}#l{left:13px}#r{right:13px}
+nav{margin:14px 0 11px}button{font:inherit;color:#e5e9ee;border:0;background:#272e35;padding:7px 11px;border-radius:5px;cursor:pointer}button:hover,button.on{color:#141a1f;background:#c7f5ee}#toggle{background:#e9edf4;color:#111;min-width:62px}input{flex:1;min-width:64px;accent-color:#92dfdb}output{font:13px ui-monospace,monospace;color:#c8d5e3}footer button{font-size:12px}p{color:#98a7b4;font-size:12px}
+@media(max-width:760px),(max-height:560px){main{max-width:100%;padding:0 10px}nav{gap:5px}button{padding:6px 8px}}
+</style><main><header><strong>三相</strong><small>复刻模型：GPT-6.3 Astra　/　24 fps</small><a href="三相.mp4">播放成片 ↗</a></header>
+<section id="stage"><video preload="auto" id="right" src="三相.mp4" playsinline></video><video preload="auto" muted id="left" src="reference.mp4" playsinline></video><i></i><label id="l">原片</label><label id="r">复刻</label></section>
+<nav><button id="toggle">播放</button><button id="prev" aria-label="上一帧">‹</button><button id="next" aria-label="下一帧">›</button><input id="seek" aria-label="定位帧" type="range" min="0" max="474" value="0"><output id="tc">000 / 474</output></nav>
+<footer id="marks"></footer><p>左右拖动画面调整分界线。空格播放或暂停，方向键逐帧查看，双击画面恢复居中。</p></main>
+<script>
+const el=id=>document.getElementById(id),a=el('left'),b=el('right'),s=el('stage'),q=el('seek'),t=el('toggle');
+const cues=[[0,'云海'],[142,'水珠'],[192,'掌火'],[241,'风旋'],[292,'合流'],[316,'分屏'],[341,'爆发'],[367,'破框'],[396,'俯冲'],[442,'冲击'],[454,'云洞']];
+function position(p){s.style.setProperty('--at',p+'%');el('l').hidden=p<12;el('r').hidden=p>88}
+function drag(e){const rect=s.getBoundingClientRect();position(Math.max(0,Math.min(100,100*(e.clientX-rect.left)/rect.width)))}
+s.onpointerdown=e=>{s.setPointerCapture(e.pointerId);drag(e)};s.onpointermove=e=>{if(s.hasPointerCapture(e.pointerId))drag(e)};s.ondblclick=()=>position(50);
+const frame=()=>Math.min(474,Math.floor(b.currentTime*24+.0001));
+function display(n){q.value=n;el('tc').value=String(n).padStart(3,'0')+' / 474';for(let btn of el('marks').children)btn.classList.toggle('on',Number(btn.value)===n)}
+function jump(n){b.pause();a.pause();n=Math.max(0,Math.min(474,n));b.currentTime=a.currentTime=(n+.16)/24;display(n)}
+function loop(){if(b.paused)return;if(Math.abs(a.currentTime-b.currentTime)>.05&&!a.seeking)a.currentTime=b.currentTime;display(frame());requestAnimationFrame(loop)}
+t.onclick=()=>{if(!b.paused)return jump(frame());if(frame()===474)jump(0);a.currentTime=b.currentTime;a.play();b.play()};
+b.onplay=()=>{t.textContent='暂停';loop()};b.onpause=()=>{t.textContent='播放';a.pause();a.currentTime=b.currentTime;display(frame())};
+el('prev').onclick=()=>jump(frame()-1);el('next').onclick=()=>jump(frame()+1);q.oninput=()=>jump(+q.value);
+for(const [n,title]of cues){let z=document.createElement('button');z.textContent=title;z.value=n;z.onclick=()=>jump(n);el('marks').append(z)}
+window.onkeydown=e=>{if(['Space','ArrowRight','ArrowLeft'].includes(e.code)){e.preventDefault();if(e.code==='Space')t.click();else jump(frame()+(e.code==='ArrowLeft'?-1:1))}};display(0);
+</script></html>
