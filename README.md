@@ -31,3 +31,35 @@ python3 render.py --out 新版本.mp4
 [镜头与着色](paint.cpp) · [光效和粒子](fx.py) · [云层](vapor.py) · [渲染入口](render.py) · [合成参数](look.json) · [剪辑导出](export_edit.py)
 
 需要重剪时，运行 `python3 export_edit.py` 生成指向本地成片的 XML 和 EDL。时间线分为 15 个动作段，声音连续。
+
+#### 三相逐镜拆解报告
+
+从总览、故事板、音轨时间轴到全部 11 个镜头，点击图片可放大查看。
+
+![报告总览](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/01.jpg)
+
+![故事板](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/02.jpg)
+
+![音轨时间轴](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/03.jpg)
+
+![镜头 1](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/04.jpg)
+
+![镜头 2](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/05.jpg)
+
+![镜头 3](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/06.jpg)
+
+![镜头 4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/07.jpg)
+
+![镜头 5](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/08.jpg)
+
+![镜头 6](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/09.jpg)
+
+![镜头 7](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/10.jpg)
+
+![镜头 8](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/11.jpg)
+
+![镜头 9](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/12.jpg)
+
+![镜头 10](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/13.jpg)
+
+![镜头 11](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/14.jpg)
