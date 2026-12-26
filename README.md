@@ -17,6 +17,8 @@
 
 ## 案例展示
 
+[《三相》逐镜报告](#三相逐镜拆解报告) · [跳到第二个案例](#武侠对决--muse-video-2)
+
 ### 《三相》· 水、火、风
 
 **复刻模型：GPT-6.3 Astra**　｜　[查看案例与源码](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang) · [下载完整工程 ZIP](https://github.com/zhenbai123/GPT-code-video-skills/archive/refs/heads/case-sanxiang.zip)
@@ -28,6 +30,50 @@
 从云海对峙到三种元素撞开云层，全片 19.79 秒，共 475 帧。沿用原片人物动作和原声，按帧重绘元素汇合与黑白冲击，拆分三联画面并重新合成光效。
 
 [原视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/reference.mp4) · [复刻视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E4%B8%89%E7%9B%B8.mp4) · [下载逐镜拆解报告（HTML）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E6%8B%86%E8%A7%A3/report.html)
+
+---
+
+#### 三相逐镜拆解报告
+
+从总览、故事板、音轨时间轴到全部 11 个镜头，点击图片可放大查看。
+
+![报告总览](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/01.jpg)
+
+![故事板](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/02.jpg)
+
+![音轨时间轴](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/03.jpg)
+
+![镜头 1](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/04.jpg)
+
+![镜头 2](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/05.jpg)
+
+![镜头 3](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/06.jpg)
+
+![镜头 4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/07.jpg)
+
+![镜头 5](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/08.jpg)
+
+![镜头 6](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/09.jpg)
+
+![镜头 7](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/10.jpg)
+
+![镜头 8](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/11.jpg)
+
+![镜头 9](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/12.jpg)
+
+![镜头 10](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/13.jpg)
+
+![镜头 11](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/14.jpg)
+
+---
+
+### 武侠对决 · Muse video 2
+
+上方为原版，下方为 Muse video 2。两段画面同步展示拔刀、空中交锋与水面追击。完整视频长 18.02 秒，分辨率 1080 × 1080。
+
+[![武侠对决上下对比](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.gif)](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
+
+[下载完整对比视频（MOV）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
 
 ---
 
