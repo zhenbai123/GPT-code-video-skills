@@ -15,6 +15,22 @@
 
 ---
 
+## 案例展示
+
+### 《三相》· 水、火、风
+
+**复刻模型：GPT-6.3 Astra**　｜　[查看案例与源码](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang) · [下载完整工程 ZIP](https://github.com/zhenbai123/GPT-code-video-skills/archive/refs/heads/case-sanxiang.zip)
+
+**左侧为原视频，右侧为复刻版**　·　同步片段预览
+
+[![三相原片与复刻版同步对照](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/compare.gif)](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang)
+
+从云海对峙到三种元素撞开云层，全片 19.79 秒，共 475 帧。沿用原片人物动作和原声，按帧重绘元素汇合与黑白冲击，拆分三联画面并重新合成光效。
+
+[原视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/reference.mp4) · [复刻视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E4%B8%89%E7%9B%B8.mp4) · [下载逐镜拆解报告（HTML）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E6%8B%86%E8%A7%A3/report.html)
+
+---
+
 ## 核心功能介绍
 
 本技能包（主技能名：`video-code-studio`）采用 **渐进式披露（Progressive Disclosure）** 架构，将视频逆向引擎、高保真复刻护栏、海量行业知识与本地可执行脚本清晰分层，既不浪费上下文 Token，又能在任意 AI 编程助手中零依赖即装即用，核心提供 **六大能力**：
