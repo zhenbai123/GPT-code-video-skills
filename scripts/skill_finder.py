@@ -250,8 +250,8 @@ def filter_offline(data: dict, track: str, query: str, code_lang: str):
         wanted = {x.strip().lower() for x in track.split(",")}
         items = [e for e in items if e["track"].lower() in wanted]
     if code_lang:
-        cl = code_lang.lower()
-        items = [e for e in items if cl in (e.get("lang") or "").lower()]
+        cl = code_lang.strip().lower()
+        items = [e for e in items if cl == (e.get("lang") or "").lower()]
     if query:
         toks = [x.lower() for x in query.split() if x.strip()]
 
